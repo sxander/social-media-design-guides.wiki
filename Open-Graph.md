@@ -1,4 +1,17 @@
+## Informations
+https://ogp.me/
+## Testtools
+https://search.google.com/structured-data/testing-tool
+https://developers.facebook.com/tools/debug/og/object
+
 ## Some Recommendations
+### Facebook
+https://developers.facebook.com/docs/sharing/best-practices#images
+
+Bilder für Open Graph-Meldungen werden in einem quadratischen Format angezeigt. Die Bilder für diese Apps sollten eine Größe von **600 x 600 Pixel** aufweisen.
+
+Bilder für andere Meldungen als Open Graph-Meldungen werden in einem rechteckigen Format angezeigt. Hier solltest du ein **Seitenverhältnis von 1,91:1 verwenden, wie 600 x 314 Pixel.**
+
 ### Github
 
 Social preview

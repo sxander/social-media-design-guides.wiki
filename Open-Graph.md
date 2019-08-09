@@ -4,7 +4,7 @@ https://ogp.me/
 https://search.google.com/structured-data/testing-tool
 https://developers.facebook.com/tools/debug/og/object
 
-## Some Recommendations
+## Recommendations
 ### Facebook
 https://developers.facebook.com/docs/sharing/best-practices#images
 

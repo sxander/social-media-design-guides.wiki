@@ -15,11 +15,19 @@ https://support.google.com/webmasters/answer/9290858?hl=de
 
 ### Tumbler
 Tumbler nennt das favicon wohl PortraitURL - die Sizes sind bekannt
+
 > {PortraitURL-16}	Die Profilbild-URL deines Blogs. 16 mal 16 Pixel.
+
 > {PortraitURL-24}	Die Profilbild-URL deines Blogs. 24 mal 24 Pixel.
+
 > {PortraitURL-30}	Die Profilbild-URL deines Blogs. 30 mal 30 Pixel.
+
 > {PortraitURL-40}	Die Profilbild-URL deines Blogs. 40 mal 40 Pixel.
+
 > {PortraitURL-48}	Die Profilbild-URL deines Blogs. 48 mal 48 Pixel.
+
 > {PortraitURL-64}	Die Profilbild-URL deines Blogs. 64 mal 64 Pixel.
+
 > {PortraitURL-96}	Die Profilbild-URL deines Blogs. 96 mal 96 Pixel.
+
 > {PortraitURL-128}	Die Profilbild-URL deines Blogs. 128 mal 128 Pixel.

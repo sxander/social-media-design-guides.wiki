@@ -3,6 +3,8 @@ https://ogp.me/
 ## Testtools
 https://search.google.com/structured-data/testing-tool
 https://developers.facebook.com/tools/debug/og/object
+## Implementation
+https://developers.facebook.com/docs/sharing/webmasters#markup
 
 ## Recommendations
 ### Facebook

@@ -16,6 +16,9 @@ https://support.google.com/webmasters/answer/66358
 https://cyber.harvard.edu/rss/examples/rss2sample.xml
 https://cyber.harvard.edu/rss/rss.html
 
+# Tester!!! http://beta.feedvalidator.org/
+
+
 https://support.google.com/webmasters/answer/114016?hl=de
 
 

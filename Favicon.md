@@ -1,5 +1,6 @@
 ## Testtools
 https://search.google.com/search-console/welcome
+https://realfavicongenerator.net/favicon_checker
 ## Recommendations
 ### Google
 https://support.google.com/webmasters/answer/9290858?hl=de
